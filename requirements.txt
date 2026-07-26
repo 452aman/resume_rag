@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langchain-chroma
+langchain-huggingface
+pypdf
+langgraph
+chromadb
+sentence-transformers
+python-dotenv
+fastapi
+mem0ai
+# langchain-mcp-adapters
+duckduckgo-search

@@ -1,0 +1,11 @@
+.env
+*_env/
+__pycache__/
+*.pyc
+*.pyo
+chroma_db/
+mem0_db/
+node_modules/
+dist/
+.DS_Store
+*.sqlite3
